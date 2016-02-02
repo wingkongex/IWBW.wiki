@@ -14,7 +14,7 @@ Returns information about surfing conditions at a specific beach ID, including t
 
 ## Parameters
 
-| Parameter | Description | Data Type | 
+| Parameter | Description | Data | 
 |-----------|------|-----|-----------|
 | days | *Optional*. The number of days to include in the response. Default is 3. | integer | 
 | units | *Optional*. Whether to return the values in imperial or metric measurements. Imperial will use feet, knots, and fahrenheit. Metric will use centimeters, kilometers per hour, and celsius. | string |
